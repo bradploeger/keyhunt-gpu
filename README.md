@@ -374,3 +374,7 @@ test/test_ptx_sequence.cpp   device PTX multiply sequence vs bignum reference
 tools/gen_vectors.py         regenerates test/vectors.h
 tools/make_test_targets.py   builds target files, optionally with a planted key
 ```
+
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. I publish this code in the open so anyone can read, check and build on it. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
